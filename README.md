@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> Remove this line to confirm you've reviewed this PR before submitting.
-
 # Zed NoAI
 
 Zed NoAI is an independent fork of [Zed](https://github.com/zed-industries/zed) for developers who want a fast code editor without built-in AI. The goal is to keep language-server completion, diagnostics, Git, debugging, extensions and the integrated terminal.
